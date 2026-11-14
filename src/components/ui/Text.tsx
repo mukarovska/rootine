@@ -3,13 +3,13 @@ import { twMerge } from "tailwind-merge";
 
 type TextColor = "primary" | "secondary";
 type TextVariant = "h1" | "h2" | "base" | "small";
-type TextWidth = "normal" | "bold";
+type TextWeight = "normal" | "bold";
 
 interface TextProps {
   children: ReactNode;
   color?: TextColor;
   variant?: TextVariant;
-  width?: TextWidth;
+  weight?: TextWeight;
   className?: string;
 }
 
@@ -25,7 +25,7 @@ const variants: Record<TextVariant, string> = {
   small: "text-small",
 };
 
-const widths: Record<TextWidth, string> = {
+const weights: Record<TextWeight, string> = {
   normal: "font-extralight",
   bold: "font-bold",
 };
@@ -34,11 +34,11 @@ export function Text({
   children,
   color = "primary",
   variant = "base",
-  width = "normal",
+  weight = "normal",
   className,
 }: TextProps) {
   const styles = twMerge(
-    `${colors[color]} ${variants[variant]} ${widths[width]}`,
+    `${colors[color]} ${variants[variant]} ${weights[weight]}`,
     className,
   );
   if (variant === "h1") {

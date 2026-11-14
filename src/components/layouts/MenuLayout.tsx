@@ -7,5 +7,7 @@ interface MenuLayoutProps {
 //TODO: Dodělat menu
 
 export function MenuLayout({ children }: MenuLayoutProps) {
-  return <main className="p-page min-h-dvh">{children}</main>;
+  return (
+    <main className="p-page min-h-dvh flex flex-col gap-5">{children}</main>
+  );
 }

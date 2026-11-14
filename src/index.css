@@ -15,6 +15,7 @@
   --color-primary: #f9fff5;
   --color-secondary: #40463f;
   --color-background: #5c7256;
+  --color-overlay: rgba(249, 255, 245, 0.3);
 
   /* Spacings */
   --spacing-page: 15px;
@@ -26,4 +27,15 @@ body {
   font-family: var(--font-primary);
   color: var(--color-primary);
   background: var(--color-background);
+}
+
+@layer components {
+  .glass {
+    background: rgba(249, 255, 245, 0.14);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 0.5px solid rgba(249, 255, 245, 0.3);
+  }
 }
