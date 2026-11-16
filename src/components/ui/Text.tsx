@@ -27,7 +27,7 @@ const variants: Record<TextVariant, string> = {
 };
 
 const weights: Record<TextWeight, string> = {
-  normal: "font-extralight",
+  normal: "font-light",
   bold: "font-bold",
 };
 
