@@ -2,10 +2,20 @@ import type { SVGProps } from "react";
 
 import { ChevronRight } from "./ChevronRight";
 import { DropletIcon } from "./DropletIcon";
+import { HomeIcon } from "./HomeIcon";
+import { LeafIcon } from "./LeafIcon";
+import { PlusIcon } from "./PlusIcon";
+import { UserIcon } from "./UserIcon";
+
+//TODO: Pořešit velikosti ikon
 
 const variants = {
   water: DropletIcon,
   chevronR: ChevronRight,
+  home: HomeIcon,
+  leaf: LeafIcon,
+  plus: PlusIcon,
+  user: UserIcon,
 };
 
 const colors = {

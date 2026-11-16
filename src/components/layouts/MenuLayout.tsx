@@ -1,15 +1,18 @@
 import type { ReactNode } from "react";
 
+import { BottomNavigation } from "./BottomNavigation";
+
 interface MenuLayoutProps {
   children: ReactNode;
 }
 
-//TODO: Dodělat menu
-
 export function MenuLayout({ children }: MenuLayoutProps) {
   return (
-    <main className="p-page min-h-dvh flex flex-col gap-5 overflow-x-clip relative">
-      {children}
-    </main>
+    <div className="overflow-x-clip relative">
+      <main className="p-page pb-22 min-h-dvh flex flex-col gap-5">
+        {children}
+      </main>
+      <BottomNavigation />
+    </div>
   );
 }
