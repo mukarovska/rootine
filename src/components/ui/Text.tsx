@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { ElementType, ReactNode } from "react";
 import { twMerge } from "tailwind-merge";
 
 type TextColor = "primary" | "secondary";
@@ -11,6 +11,7 @@ interface TextProps {
   variant?: TextVariant;
   weight?: TextWeight;
   className?: string;
+  as?: ElementType;
 }
 
 const colors: Record<TextColor, string> = {
@@ -35,16 +36,20 @@ export function Text({
   color = "primary",
   variant = "base",
   weight = "normal",
+  as,
   className,
 }: TextProps) {
-  const styles = twMerge(
-    `${colors[color]} ${variants[variant]} ${weights[weight]}`,
-    className,
+  const Component =
+    variant === "h1" ? "h1" : variant === "h2" ? "h2" : (as ?? "p");
+
+  return (
+    <Component
+      className={twMerge(
+        `${colors[color]} ${variants[variant]} ${weights[weight]}`,
+        className,
+      )}
+    >
+      {children}
+    </Component>
   );
-  if (variant === "h1") {
-    return <h1 className={styles}>{children}</h1>;
-  } else if (variant === "h2") {
-    return <h2 className={styles}>{children}</h2>;
-  }
-  return <p className={styles}>{children}</p>;
 }

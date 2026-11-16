@@ -8,6 +8,6 @@ interface CardProps {
 
 export function Card({ className, children }: CardProps) {
   return (
-    <div className={twJoin("glass rounded-2xl", className)}>{children}</div>
+    <div className={twJoin("glass rounded-2xl p-2", className)}>{children}</div>
   );
 }

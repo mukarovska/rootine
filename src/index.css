@@ -15,7 +15,7 @@
   --color-primary: #f9fff5;
   --color-secondary: #40463f;
   --color-background: #5c7256;
-  --color-overlay: rgba(249, 255, 245, 0.3);
+  --color-overlay: rgba(249, 255, 245, 0.15);
 
   /* Spacings */
   --spacing-page: 15px;
@@ -31,7 +31,7 @@ body {
 
 @layer components {
   .glass {
-    background: rgba(249, 255, 245, 0.14);
+    background: rgba(249, 255, 245, 0.1);
     border-radius: 16px;
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(6px);
