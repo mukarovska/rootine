@@ -1,6 +1,5 @@
 import plant1 from "../../assets/plant1.png";
 import { Card } from "../ui/Card";
-import { Text } from "../ui/Text";
 
 //TODO: Ikona lokace
 //TODO: Badge
@@ -12,11 +11,9 @@ export function PlantCard() {
         <img className="max-h-full max-w-full" src={plant1} alt="plant1" />
       </div>
       <div className="text-center">
-        <Text variant="h2" weight="bold">
-          Monstera deliciosa
-        </Text>
-        <Text>Obývák</Text>
-        <Text>Spokojená</Text>
+        <h2>Monstera deliciosa</h2>
+        <p>Obývák</p>
+        <p>Spokojená</p>
       </div>
     </Card>
   );
