@@ -7,8 +7,6 @@ import { LeafIcon } from "./LeafIcon";
 import { PlusIcon } from "./PlusIcon";
 import { UserIcon } from "./UserIcon";
 
-//TODO: Pořešit velikosti ikon
-
 const variants = {
   water: DropletIcon,
   chevronR: ChevronRight,
@@ -24,9 +22,9 @@ const colors = {
 };
 
 const sizes = {
-  xs: "size-3",
-  s: "size-5",
-  m: "size-7",
+  xs: "h-3",
+  s: "h-[19px]",
+  m: "h-7",
 };
 
 type IconVariant = keyof typeof variants;
@@ -51,7 +49,7 @@ export function Icon({
   return (
     <SvgIcon
       aria-hidden="true"
-      className={`${sizes[size]} ${colors[color]} ${className ?? ""}`}
+      className={`${sizes[size]} w-auto ${colors[color]} ${className ?? ""}`}
       {...props}
     />
   );

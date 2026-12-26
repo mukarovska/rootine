@@ -3,7 +3,7 @@ import type { SVGProps } from "react";
 export function LeafIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
-      viewBox="0 0 17 18"
+      viewBox="0 0 16.93 17.05"
       xmlns="http://www.w3.org/2000/svg"
       fill="currentColor"
       {...props}

@@ -5,7 +5,7 @@ export function PlusIcon(props: SVGProps<SVGSVGElement>) {
     <svg
       xmlns="http://www.w3.org/2000/svg"
       fill="none"
-      viewBox="0 0 24 24"
+      viewBox="2.5 2.5 19 19"
       strokeWidth={4}
       stroke="currentColor"
       {...props}

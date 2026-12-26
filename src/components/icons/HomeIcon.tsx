@@ -3,7 +3,7 @@ import type { SVGProps } from "react";
 export function HomeIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
-      viewBox="0 0 22 18"
+      viewBox="0 0 21.32 17.74"
       xmlns="http://www.w3.org/2000/svg"
       fill="currentColor"
       {...props}
