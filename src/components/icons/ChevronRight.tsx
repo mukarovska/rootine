@@ -5,7 +5,7 @@ export function ChevronRight(props: SVGProps<SVGSVGElement>) {
     <svg
       xmlns="http://www.w3.org/2000/svg"
       fill="none"
-      viewBox="0 0 24 24"
+      viewBox="7.35 3.6 9.3 16.8"
       strokeWidth={1.8}
       stroke="currentColor"
       {...props}

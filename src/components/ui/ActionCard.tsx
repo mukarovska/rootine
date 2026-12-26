@@ -20,7 +20,7 @@ export function ActionCard() {
           </div>
         </div>
         <div className="glass p-1 rounded-xl h-full w-10.5 flex items-center justify-center">
-          <Icon variant="chevronR" size="s" />
+          <Icon variant="chevronR" size="xs" />
         </div>
       </div>
     </Card>
