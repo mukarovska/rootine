@@ -6,7 +6,7 @@ import { Card } from "../ui/Card";
 
 export function PlantCard() {
   return (
-    <Card className="min-w-40 flex flex-col gap-1">
+    <Card className="w-45 flex flex-col gap-1 shadow-none">
       <div className="bg-overlay rounded-t-xl p-1 h-30 flex justify-center">
         <img className="max-h-full max-w-full" src={plant1} alt="plant1" />
       </div>
