@@ -5,5 +5,9 @@ export const Route = createRootRoute({
 });
 
 function RootComponent() {
-  return <Outlet />;
+  return (
+    <div className="min-h-dvh w-full">
+      <Outlet />
+    </div>
+  );
 }

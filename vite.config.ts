@@ -1,3 +1,4 @@
+import tailwindcss from "@tailwindcss/vite";
 import { tanstackRouter } from "@tanstack/router-plugin/vite";
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
@@ -10,6 +11,7 @@ export default defineConfig({
       target: "react",
       autoCodeSplitting: true,
     }),
+    tailwindcss(),
     react(),
     VitePWA({
       registerType: "prompt",
@@ -28,7 +30,7 @@ export default defineConfig({
       },
 
       workbox: {
-        globPatterns: ["**/*.{js,css,html,svg,png,ico}"],
+        globPatterns: ["**/*.{js,css,html,svg,png,ico,webp}"],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
       },
