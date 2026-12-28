@@ -1,4 +1,4 @@
-import plant1 from "../../assets/plant1.png";
+import plant1 from "../../assets/plant1.webp";
 import { Card } from "../ui/Card";
 
 //TODO: Ikona lokace
